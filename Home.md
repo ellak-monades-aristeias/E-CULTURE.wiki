@@ -13,3 +13,8 @@ Welcome to the E-CULTURE wiki!
 Παραδοτέο 3. Ερωτηματολόγια και τεκμηρίωση της αποτελεσματικότητας, παροχής κινήτρων/ εμπλοκής.  
 Για την αξιολόγηση δημιουργήθηκε το εξης ερωτηματολόγιο: https://docs.google.com/forms/d/1BltsQAtPhbrYXkH5PcBB_IApRZFh_dax4vEbAtxXEGY/viewform?c=0&w=1  
 Το ερωτηματολόγιο αυτό απαντήθηκε από 20 άτομα με χαρακτηριστικά που φαίνονται στα παρακάτω γραφήματα:  
+![Age](https://github.com/ellak-monades-aristeias/E-CULTURE/blob/master/Images/Age.png)  
+  
+![Male-Female](https://github.com/ellak-monades-aristeias/E-CULTURE/blob/master/Images/Male-Female.png)  
+  
+![Education](https://github.com/ellak-monades-aristeias/E-CULTURE/blob/master/Images/Education.png)
